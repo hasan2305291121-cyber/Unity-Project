@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 26
+  productGUID: 4b9d7a1c3e5f4082a6c1d9e7b3f5a801
+  companyName: Independent Developer
+  productName: Aurora Circuit 3D
+  defaultScreenWidth: 1280
+  defaultScreenHeight: 720
+  defaultScreenWidthWeb: 960
+  defaultScreenHeightWeb: 600
+  defaultIsNativeResolution: 1
+  runInBackground: 1
+  fullscreenMode: 3
+  scriptingRuntimeVersion: 1
+  apiCompatibilityLevelPerPlatform: {}
+  activeInputHandler: 0
