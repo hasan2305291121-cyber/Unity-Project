@@ -1,0 +1,12 @@
+AURORA CIRCUIT 3D
+
+Copyright (c) 2026 [Actual Author / Team Name].
+
+This notice is a template for the project-specific work, including original scripts,
+scene setup, gameplay layout and UI composition. Replace the bracketed placeholder
+with the actual rights-holder name before distribution or submission.
+
+Unity, Unity Editor, Unity trademarks, and any third-party packages or assets remain
+the property of their respective owners and are governed by their own licences.
+
+Follow your institution's rules on attribution and AI-assisted work.
